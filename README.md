@@ -4,7 +4,6 @@
   <img src="https://res.cloudinary.com/dwjv6orjf/image/upload/v1650242782/tgjxryqqdcchxe3xq6n2.png" alt="Logo" width="200" height="180">
   <h1 align="center">NutriSó Web</h1>
 </p>
-
 <details open="open">
   <summary><h2 style="display: inline-block">Table of Contents</h2></summary>
   <ol>
