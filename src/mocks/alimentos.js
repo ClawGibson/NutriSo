@@ -286,5 +286,9 @@ export default {
             id: 8,
             label: 'Otros',
         },
+        {
+            id: 9,
+            label: '',
+        }
     ],
 };
